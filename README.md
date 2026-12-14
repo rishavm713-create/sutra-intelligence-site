@@ -223,3 +223,9 @@ Permission to use any of it is available on request. See [LICENSE](LICENSE) and 
 
 ## Core technology (added 2026-11-27)
 Section 07 lists ten original TOKEN ZOMBIE ideas as SUTRA core technology, each labelled; numbers marked measured or estimated; intended personal non-commercial terms (draft licence, not in force).
+
+---
+
+<p align="center">SUTRA INTELLIGENCE · Created by <a href="https://github.com/rishavm713-create">Rishav Mishra</a> · <a href="https://rishavm713-create.github.io/">Portfolio</a></p>
+
+<p align="center"><a href="https://github.com/rishavm713-create/file-sutra">FileSutra</a> · <a href="https://editsutra.github.io/">EditSutra</a> · <a href="https://github.com/rishavm713-create/token-zombie">Token Zombie</a> · <a href="https://github.com/rishavm713-create/clientsutra">ClientSutra</a> · <a href="https://github.com/rishavm713-create/jobsutra">JobSutra</a> · <a href="https://github.com/rishavm713-create/websutra">WebSutra</a></p>
