@@ -229,3 +229,10 @@ Section 07 lists ten original TOKEN ZOMBIE ideas as SUTRA core technology, each 
 <p align="center">SUTRA INTELLIGENCE · Created by <a href="https://github.com/rishavm713-create">Rishav Mishra</a> · <a href="https://rishavm713-create.github.io/">Portfolio</a></p>
 
 <p align="center"><a href="https://github.com/rishavm713-create/file-sutra">FileSutra</a> · <a href="https://editsutra.github.io/">EditSutra</a> · <a href="https://github.com/rishavm713-create/token-zombie">Token Zombie</a> · <a href="https://github.com/rishavm713-create/clientsutra">ClientSutra</a> · <a href="https://github.com/rishavm713-create/jobsutra">JobSutra</a> · <a href="https://github.com/rishavm713-create/websutra">WebSutra</a></p>
+
+## Star history
+
+<a href="https://star-history.com/#rishavm713-create/sutra-intelligence-site&Date"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=rishavm713-create/sutra-intelligence-site&type=Date&theme=dark">
+<img alt="Star history chart for rishavm713-create/sutra-intelligence-site" src="https://api.star-history.com/svg?repos=rishavm713-create/sutra-intelligence-site&type=Date" width="600">
+</picture></a>
